@@ -1,6 +1,6 @@
 @font-face {
   font-family: "Mona Sans";
-  src: url("http://jibaras.com/wp-content/themes/jibaras/assets/fonts/mona-sans-latin-wdth-normal.woff2") format("woff2");
+  src: url("https://jibaras.com/wp-content/themes/jibaras/assets/fonts/mona-sans-latin-wdth-normal.woff2") format("woff2");
   font-weight: 200 900;
   font-stretch: 75% 125%;
   font-style: normal;
@@ -8,7 +8,7 @@
 }
 @font-face {
   font-family: "Mona Sans";
-  src: url("http://jibaras.com/wp-content/themes/jibaras/assets/fonts/mona-sans-latin-wdth-italic.woff2") format("woff2");
+  src: url("https://jibaras.com/wp-content/themes/jibaras/assets/fonts/mona-sans-latin-wdth-italic.woff2") format("woff2");
   font-weight: 200 900;
   font-stretch: 75% 125%;
   font-style: italic;
@@ -54,7 +54,7 @@ main > section { margin-block: 0; }
 
 /* Header */
 .site-header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.1rem var(--gutter); background: var(--lime); color: var(--green); }
-.site-logo { width: clamp(104px, 12vw, 150px); aspect-ratio: 453.85 / 103.5; background: currentColor; -webkit-mask: url("http://jibaras.com/wp-content/themes/jibaras/assets/img/word.svg") center / contain no-repeat; mask: url("http://jibaras.com/wp-content/themes/jibaras/assets/img/word.svg") center / contain no-repeat; }
+.site-logo { width: clamp(104px, 12vw, 150px); aspect-ratio: 453.85 / 103.5; background: currentColor; -webkit-mask: url("https://jibaras.com/wp-content/themes/jibaras/assets/img/word.svg") center / contain no-repeat; mask: url("https://jibaras.com/wp-content/themes/jibaras/assets/img/word.svg") center / contain no-repeat; }
 .site-logo:focus-visible { outline: none; opacity: .6; }
 .site-menu, .footer-menu, .footer-contact { display: flex; flex-wrap: wrap; margin: 0; padding: 0; list-style: none; }
 .site-menu { gap: clamp(.9rem, 3vw, 2.5rem); }
@@ -76,7 +76,7 @@ main > section { margin-block: 0; }
 .wp-block-button .wp-block-button__link:hover { background: var(--indigo); }
 
 /* Hero */
-.hero { position: relative; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-end; min-height: min(calc(100svh - 76px), 860px); padding: clamp(19rem, 40vh, 25rem) var(--gutter) clamp(2.5rem, 6vh, 4.5rem); background: var(--violet) url("http://jibaras.com/wp-content/themes/jibaras/assets/img/bg-purple.webp") center / cover; color: #fff; text-align: center; }
+.hero { position: relative; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-end; min-height: min(calc(100svh - 76px), 860px); padding: clamp(19rem, 40vh, 25rem) var(--gutter) clamp(2.5rem, 6vh, 4.5rem); background: var(--violet) url("https://jibaras.com/wp-content/themes/jibaras/assets/img/bg-purple.webp") center / cover; color: #fff; text-align: center; }
 .hero-logo { width: min(700px, 88%); margin: 0 auto; }
 .hero-logo img { width: 100%; }
 .hero h1 { margin-top: clamp(1.25rem, 3vh, 2rem); font-size: clamp(1.1rem, 2.7vw, 2.3rem); letter-spacing: .14em; }
@@ -99,7 +99,7 @@ main > section { margin-block: 0; }
 .sticker-stack { width: clamp(125px, 19vw, 290px); left: 76%; top: 9%; }
 
 /* Coral statement */
-.statement { padding: clamp(5rem, 13vw, 11rem) var(--gutter); background: var(--coral) url("http://jibaras.com/wp-content/themes/jibaras/assets/img/bg-coral.webp") center / cover; color: var(--ink); text-align: center; }
+.statement { padding: clamp(5rem, 13vw, 11rem) var(--gutter); background: var(--coral) url("https://jibaras.com/wp-content/themes/jibaras/assets/img/bg-coral.webp") center / cover; color: var(--ink); text-align: center; }
 .statement p { max-width: 21em; margin: 0 auto; font-size: clamp(1.3rem, 3.5vw, 3.1rem); font-weight: 400; font-stretch: 125%; line-height: 1.35; letter-spacing: .05em; text-transform: uppercase; text-wrap: balance; }
 .statement em { font-weight: 900; }
 
@@ -114,8 +114,8 @@ main > section { margin-block: 0; }
 .art { padding: 0; background-position: center; background-repeat: no-repeat; }
 .art::before { content: ""; flex: 1; width: 64%; align-self: center; background: currentColor; -webkit-mask: var(--shape) center / contain no-repeat; mask: var(--shape) center / contain no-repeat; }
 .art.mark::before { width: 46%; margin-block: 14%; }
-.art.flower { --shape: url("http://jibaras.com/wp-content/themes/jibaras/assets/img/flower.svg"); }
-.art.mark { --shape: url("http://jibaras.com/wp-content/themes/jibaras/assets/img/mark.svg"); }
+.art.flower { --shape: url("https://jibaras.com/wp-content/themes/jibaras/assets/img/flower.svg"); }
+.art.mark { --shape: url("https://jibaras.com/wp-content/themes/jibaras/assets/img/mark.svg"); }
 .is-lime { background-color: var(--lime); }
 .is-pink { background-color: var(--pink); }
 .is-yellow { background-color: var(--yellow); }
@@ -131,7 +131,7 @@ main > section { margin-block: 0; }
 .page-top { position: relative; overflow: hidden; padding: clamp(4rem, 10vw, 8.5rem) var(--gutter); }
 .page-top p { margin-top: 1.5rem; font-size: clamp(1.1rem, 1.7vw, 1.4rem); }
 .page-top > * { position: relative; max-width: 62rem; }
-.page-top::after { content: ""; position: absolute; right: -5%; top: 50%; width: clamp(150px, 34vw, 540px); aspect-ratio: 1; background: var(--petal, var(--orange)); translate: 0 -50%; -webkit-mask: url("http://jibaras.com/wp-content/themes/jibaras/assets/img/flower.svg") center / contain no-repeat; mask: url("http://jibaras.com/wp-content/themes/jibaras/assets/img/flower.svg") center / contain no-repeat; z-index: 0; }
+.page-top::after { content: ""; position: absolute; right: -5%; top: 50%; width: clamp(150px, 34vw, 540px); aspect-ratio: 1; background: var(--petal, var(--orange)); translate: 0 -50%; -webkit-mask: url("https://jibaras.com/wp-content/themes/jibaras/assets/img/flower.svg") center / contain no-repeat; mask: url("https://jibaras.com/wp-content/themes/jibaras/assets/img/flower.svg") center / contain no-repeat; z-index: 0; }
 .page-top > * { z-index: 1; }
 .page-top.is-pink { --petal: #ff9ff3; }
 .page-top.is-yellow { --petal: #ffd400; }
@@ -142,7 +142,7 @@ main > section { margin-block: 0; }
 .service h2 { font-size: clamp(1.5rem, 3.2vw, 2.9rem); }
 .service .service-text > ul { margin: 1.5rem 0 0; padding: 0; list-style: none; }
 .service li { position: relative; padding: .3rem 0 .3rem 2rem; }
-.service li::before { content: ""; position: absolute; left: 0; top: .7em; width: 1.05rem; height: 1.05rem; background: currentColor; -webkit-mask: url("http://jibaras.com/wp-content/themes/jibaras/assets/img/flower.svg") center / contain no-repeat; mask: url("http://jibaras.com/wp-content/themes/jibaras/assets/img/flower.svg") center / contain no-repeat; }
+.service li::before { content: ""; position: absolute; left: 0; top: .7em; width: 1.05rem; height: 1.05rem; background: currentColor; -webkit-mask: url("https://jibaras.com/wp-content/themes/jibaras/assets/img/flower.svg") center / contain no-repeat; mask: url("https://jibaras.com/wp-content/themes/jibaras/assets/img/flower.svg") center / contain no-repeat; }
 
 /* Two columns of text */
 .split { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 6vw, 6rem); align-items: center; }
@@ -152,7 +152,7 @@ main > section { margin-block: 0; }
 /* Closing call to action */
 .closing { overflow: hidden; display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 6vw, 6rem); align-items: center; padding: clamp(4rem, 9vw, 8rem) var(--gutter); background: var(--lime); }
 .closing p { margin-top: 1.25rem; }
-.closing::after { content: ""; aspect-ratio: 453.85 / 590; width: min(100%, 420px); justify-self: center; background: var(--green); -webkit-mask: url("http://jibaras.com/wp-content/themes/jibaras/assets/img/word.svg") top / 100% 16.666% repeat-y; mask: url("http://jibaras.com/wp-content/themes/jibaras/assets/img/word.svg") top / 100% 16.666% repeat-y; }
+.closing::after { content: ""; aspect-ratio: 453.85 / 590; width: min(100%, 420px); justify-self: center; background: var(--green); -webkit-mask: url("https://jibaras.com/wp-content/themes/jibaras/assets/img/word.svg") top / 100% 16.666% repeat-y; mask: url("https://jibaras.com/wp-content/themes/jibaras/assets/img/word.svg") top / 100% 16.666% repeat-y; }
 
 /* Contact */
 .contact-list { margin: 0; padding: 0; list-style: none; }
@@ -212,8 +212,8 @@ main > section { margin-block: 0; }
 [data-theme="dark"] .wp-block-button__link,
 [data-theme="dark"] .hero .wp-block-button + .wp-block-button .wp-block-button__link:hover { background: var(--lime); color: var(--ink); }
 [data-theme="dark"] .wp-block-button__link:hover { background: #fff; color: var(--ink); }
-[data-theme="dark"] .hero { background-image: linear-gradient(rgba(22, 12, 84, .58), rgba(22, 12, 84, .58)), url("http://jibaras.com/wp-content/themes/jibaras/assets/img/bg-purple.webp"); }
-[data-theme="dark"] .statement { background-image: linear-gradient(rgba(38, 14, 44, .68), rgba(38, 14, 44, .68)), url("http://jibaras.com/wp-content/themes/jibaras/assets/img/bg-coral.webp"); color: var(--yellow); }
+[data-theme="dark"] .hero { background-image: linear-gradient(rgba(22, 12, 84, .58), rgba(22, 12, 84, .58)), url("https://jibaras.com/wp-content/themes/jibaras/assets/img/bg-purple.webp"); }
+[data-theme="dark"] .statement { background-image: linear-gradient(rgba(38, 14, 44, .68), rgba(38, 14, 44, .68)), url("https://jibaras.com/wp-content/themes/jibaras/assets/img/bg-coral.webp"); color: var(--yellow); }
 [data-theme="dark"] :is(.tile, .page-top, .service):is(.is-lime, .is-pink, .is-yellow):not(.art) { background-color: var(--dusk); color: #eef3ea; }
 [data-theme="dark"] :is(.tile, .service).is-indigo:not(.art) { background-color: #2b2562; color: #eef3ea; }
 [data-theme="dark"] :is(.tile, .page-top, .service).is-lime :is(h1, h2, h3) { color: var(--lime); }
