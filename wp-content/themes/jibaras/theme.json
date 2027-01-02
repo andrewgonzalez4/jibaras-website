@@ -1,0 +1,32 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 2,
+  "settings": {
+    "appearanceTools": true,
+    "layout": { "contentSize": "720px", "wideSize": "1240px" },
+    "color": {
+      "defaultPalette": false,
+      "palette": [
+        { "slug": "violet", "name": "Violet", "color": "#775ff9" },
+        { "slug": "indigo", "name": "Indigo", "color": "#5145c9" },
+        { "slug": "lime", "name": "Lime", "color": "#ebef5e" },
+        { "slug": "coral", "name": "Coral", "color": "#fd7256" },
+        { "slug": "pink", "name": "Pink", "color": "#f790ea" },
+        { "slug": "yellow", "name": "Yellow", "color": "#fee73f" },
+        { "slug": "orange", "name": "Orange", "color": "#ff7f00" },
+        { "slug": "green", "name": "Green", "color": "#356560" },
+        { "slug": "ink", "name": "Deep green", "color": "#163532" },
+        { "slug": "white", "name": "White", "color": "#ffffff" }
+      ]
+    },
+    "typography": {
+      "fontFamilies": [
+        { "slug": "mona", "name": "Mona Sans", "fontFamily": "\"Mona Sans\", \"Helvetica Neue\", Arial, sans-serif" }
+      ]
+    }
+  },
+  "styles": {
+    "color": { "background": "#ffffff", "text": "#163532" },
+    "typography": { "fontFamily": "var(--wp--preset--font-family--mona)", "fontSize": "1.125rem", "lineHeight": "1.6" }
+  }
+}
